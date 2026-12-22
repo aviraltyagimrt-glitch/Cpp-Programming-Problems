@@ -4,6 +4,7 @@
 using namespace std;
 int main()
 {
+    // Checking whether the strings are anagram or not
     string name1;
     string name2;
     cout << "Enter the first string" << endl;
