@@ -3,6 +3,7 @@
 using namespace std;
 int main()
 {
+    //Convert the integer into string
     string str;
     int num;
     cout << "Enter the string" << endl;
@@ -13,5 +14,4 @@ int main()
         cout << num << endl;
     }
     cout << "Successfully converted string into integer" << endl;
-    //Convert the integer into string
 }
