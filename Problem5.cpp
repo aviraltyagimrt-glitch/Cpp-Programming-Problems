@@ -10,12 +10,14 @@ int main()
     cout << "The value of large is: " << large << endl;
     cout << "The value of larger is: " << larger << endl;
     cout << "The conversion is " << (char)larger << endl;
+    // Converting lowercase to uppercase
     for(char i = 'a'; i <= 'z'; i++)
     {
        int u = (int)i + 65;
        int z = u - 97;
        cout << (char)z << endl;
     }
+    // Converting uppercase to lowercase
     for(char j = 'A';j<'Z';j++)
     {
         // cout << (int)j << endl;
