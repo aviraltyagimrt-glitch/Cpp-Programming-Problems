@@ -1,6 +1,16 @@
 #include<iostream>
 #include<string>
+#include<algorithm>
 using namespace std;
+int strlen(string str)
+{
+    int len = 0;
+    while(str[len] != '\0')
+    {
+        len++;
+    }
+    return len;
+}
 int main()
 {
     string str1 = "Aviral";
@@ -11,6 +21,7 @@ int main()
         rev = rev + str1[i];
     }
     cout << endl;
+    cout << strlen(str1) << endl;
     cout << rev << endl;
     // Second Method Using Standard Library
     string str2 = "Tyagi";
